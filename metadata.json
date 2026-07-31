@@ -1,0 +1,6 @@
+{
+  "name": "Weekly Investment",
+  "description": "Weekly return investment app with JazzCash and EasyPaisa funding, offering plans from 300 to 12,000 PKR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

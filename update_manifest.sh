@@ -1,0 +1,2 @@
+#!/bin/bash
+sed -i '/<category android:name="android.intent.category.LAUNCHER" \/>/a \            <\/intent-filter>\n            <intent-filter>\n                <action android:name="android.intent.action.VIEW" \/>\n                <category android:name="android.intent.category.DEFAULT" \/>\n                <category android:name="android.intent.category.BROWSABLE" \/>\n                <data android:scheme="investmentapp" android:host="approve" \/>' app/src/main/AndroidManifest.xml

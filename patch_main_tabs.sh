@@ -1,0 +1,1 @@
+sed -i 's/onApproveDeposit = { txId -> viewModel.approveDeposit(txId) }/onApproveTransaction = { txId, type -> if (type == "WITHDRAWAL") viewModel.approveWithdrawal(txId) else viewModel.approveDeposit(txId) }/' app/src/main/java/com/example/MainActivity.kt
